@@ -3,11 +3,11 @@
 public class Main {
     public static void main(String[] args) {
         int account = 780;
-        int topUpAmount = 1_170;
+        int topUpAmount = 1_000;
 
         int bonus;
 
-        if (topUpAmount > 1000) {
+        if (topUpAmount >= 1000) {
             bonus = topUpAmount / 100;
         } else {
             bonus = 0;
